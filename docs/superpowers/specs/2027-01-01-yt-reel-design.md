@@ -1,6 +1,6 @@
 # /yt-reel: topic in, finished Short out
 
-Status: awaiting approval. Nothing is built yet.
+Status: built. No real video has been made with it yet.
 
 ## Intent
 

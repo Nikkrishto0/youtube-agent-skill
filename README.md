@@ -1,7 +1,8 @@
 # The YouTube agent skill
 
-Eleven Claude skills that run a YouTube channel. Free, MIT, no signup, no API key, nothing to
-connect.
+Twelve Claude skills that run a YouTube channel. Free and MIT. Eleven of them need no signup, no API
+key and nothing to connect. The twelfth, `/yt-reel`, makes a finished video, so it uses credits on
+your own vidIQ account, and it asks before it spends any.
 
 One of them writes your script off 21 hook formulas and scores the hook before you waste a take on
 it. One lints the title and the thumbnail as a single pairing, because writing them separately is
@@ -38,7 +39,7 @@ Or as a plugin:
 ```
 
 Project-local instead of global: copy the same folders into your repo's `.claude/skills/`. No Claude
-Code at all? Paste any single `SKILL.md` at the top of a chat and it runs as a mode. You lose the six
+Code at all? Paste any single `SKILL.md` at the top of a chat and it runs as a mode. You lose the seven
 Python tools, which is most of the point of `/yt-script`, `/yt-retention` and `/yt-edit`, but the
 rest works.
 
@@ -47,7 +48,7 @@ Then spend ten minutes on [`templates/voice.md`](templates/voice.md). Copy it to
 my voice.md from these". Every skill reads that file. It matters more here than anywhere else,
 because you have to say the words out loud.
 
-## The eleven
+## The twelve
 
 | command | what it does |
 | --- | --- |
@@ -59,11 +60,12 @@ because you have to say the words out loud.
 | `/yt-viral` | What is working in your niche, ranked by multiple over each channel's own median. |
 | `/yt-retention` | Your retention export read properly: hook leak, the cliffs, the slide, and what to change. |
 | `/yt-shorts` | The Shorts already inside a long video, with a new first line written for each. |
+| `/yt-reel` | One topic into a finished faceless Short: script, voice, pictures, captions. Needs vidIQ. You approve the script, then the price. |
 | `/yt-seo` | The description, the tags that are worth having, and the three queries this should win. |
 | `/yt-chapters` | Chapters from a transcript, validated against YouTube's own rules so they render. |
 | `/yt-audit` | The whole channel, ending in ONE fix rather than twenty. |
 
-## The six tools
+## The seven tools
 
 Every one of these runs on a clean Python 3 with no dependencies. They are the reason the skills are
 not just prompts.
@@ -75,6 +77,7 @@ python3 skills/yt-edit/deadair.py transcript.srt               # edit decision l
 python3 skills/yt-chapters/chapters.py transcript.srt          # validated chapters
 python3 skills/yt-retention/retention.py retention.csv         # where they left, and why
 python3 skills/yt-viral/swipe.py collected.json --min 2.0      # outliers by own-channel multiple
+python3 skills/yt-reel/reelplan.py plan.json                   # a Short's structure, pace and price
 ```
 
 ## The fine print
@@ -85,6 +88,9 @@ The part most packs leave out.
 pack different from the LinkedIn and Instagram ones, where posting is not available at all. It is
 still not built here: every skill ends in a block you copy and a question — ship it, or change it?
 Anything that claims to run your channel unattended should be read with that distinction in mind.
+
+**`/yt-reel` costs money.** About 145 vidIQ credits for a 45-second Short, estimated from the price
+list on 2027-01-01. It shows the live price and waits for your yes. Redos cost extra.
 
 **`hookscore.py` is a heuristic, not a predictor.** The panel was built and calibrated against 74
 real short-form hooks (the first 15 seconds of auto-captions, top-8 and bottom-8 by views across
