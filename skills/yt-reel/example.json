@@ -1,0 +1,31 @@
+{
+  "topic": "Why honey almost never spoils",
+  "duration": 45,
+  "look": "warm amber light, macro detail, dark background, slow movement",
+  "lead_magnet": {"name": "One-page pantry list: what lasts and what does not", "exists": false},
+  "script": [
+    {"section": "hook", "text": "You waste food every week, but one jar in your kitchen almost never dies. Why?"},
+    {"section": "lock-in", "text": "Honey can stay good for years, and two things inside it do the work."},
+    {"section": "body-1", "text": "First, there is very little water. Microbes need water to grow, and honey pulls it away from them."},
+    {"section": "re-hook-1", "text": "But dry is only half of it."},
+    {"section": "body-2", "text": "Honey is also acidic, and most bacteria struggle to grow in acid."},
+    {"section": "re-hook-2", "text": "So how do people still ruin it?"},
+    {"section": "body-3", "text": "They leave the lid open. Honey takes in moisture from the air, and then it can ferment."},
+    {"section": "closing", "text": "Keep it sealed, and that jar can outlast almost everything beside it."},
+    {"section": "cta", "text": "Comment PANTRY, and I will send you the list."}
+  ],
+  "shots": [
+    {"section": "hook", "source": "ai_video", "seconds": 5, "prompt": "Macro shot, a dusty honey jar glowing amber on a dark shelf while food around it wilts"},
+    {"section": "lock-in", "source": "stock", "seconds": 4, "query": "honey dripping macro"},
+    {"section": "body-1", "source": "ai_image", "seconds": 3.5, "prompt": "Cutaway of thick honey drawing water out of a tiny microbe, amber light, dark background"},
+    {"section": "body-1", "source": "stock", "seconds": 3.5, "query": "honey spoon slow motion"},
+    {"section": "re-hook-1", "source": "stock", "seconds": 3, "query": "honeycomb close up"},
+    {"section": "body-2", "source": "ai_image", "seconds": 3.5, "prompt": "Bacteria shrinking back from a glowing amber liquid, macro, dark background"},
+    {"section": "body-2", "source": "stock", "seconds": 3, "query": "bees on honeycomb"},
+    {"section": "re-hook-2", "source": "stock", "seconds": 3, "query": "open jar kitchen"},
+    {"section": "body-3", "source": "ai_image", "seconds": 3.5, "prompt": "Open honey jar with faint mist sinking into it and small bubbles rising, amber light"},
+    {"section": "body-3", "source": "stock", "seconds": 3.5, "query": "closing jar lid"},
+    {"section": "closing", "source": "ai_video", "seconds": 5, "prompt": "Sealed honey jar glowing amber as the shelf around it ages and empties, slow push in"},
+    {"section": "cta", "source": "stock", "seconds": 4, "query": "organized pantry shelf"}
+  ]
+}
